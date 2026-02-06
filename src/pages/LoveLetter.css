@@ -1,0 +1,116 @@
+.letter-content {
+  text-align: center;
+  position: relative;
+  padding: 2.5rem 2rem;
+  background: var(--paper);
+  border-radius: 24px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  animation: cardAppear 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.letter-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--blush), transparent);
+  border-radius: 2px;
+}
+
+.letter-intro {
+  font-family: var(--font-display);
+  font-size: clamp(0.8rem, 2vw, 0.9rem);
+  font-style: italic;
+  color: var(--ink-muted);
+  margin: 0 0 0.25rem;
+}
+
+.letter-title {
+  font-family: var(--font-script);
+  font-size: clamp(2.2rem, 7vw, 3.2rem);
+  font-weight: 400;
+  color: var(--rose-deep);
+  margin: 0 0 1.5rem;
+  line-height: 1.2;
+}
+
+.reasons-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  text-align: left;
+}
+
+.reason-item {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 2.6vw, 1.22rem);
+  color: var(--ink-soft);
+  line-height: 1.8;
+  padding: 0.65rem 0 0.65rem 2.25rem;
+  position: relative;
+  animation: reasonIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  border-bottom: 1px solid rgba(232, 160, 176, 0.2);
+}
+
+.reason-item:last-of-type {
+  border-bottom: none;
+}
+
+.reason-heart {
+  position: absolute;
+  left: 0;
+  top: 0.65rem;
+  color: var(--rose);
+  font-size: 0.9rem;
+  opacity: 0.85;
+  transition: transform 0.3s ease;
+}
+
+.reason-item:hover .reason-heart {
+  transform: scale(1.25);
+}
+
+@keyframes reasonIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.letter-ps {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 2.4vw, 1.12rem);
+  font-style: italic;
+  color: var(--ink-muted);
+  margin: 0 0 1.75rem;
+}
+
+.btn-next {
+  background: linear-gradient(135deg, var(--rose-deep) 0%, var(--rose) 50%, var(--rose-light) 100%);
+  color: var(--paper);
+  box-shadow: 0 6px 24px rgba(212, 122, 138, 0.35);
+}
+
+.btn-next:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 32px rgba(212, 122, 138, 0.4);
+}

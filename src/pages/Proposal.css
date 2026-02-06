@@ -1,0 +1,114 @@
+.proposal-layout .romantic-main {
+  max-width: 520px;
+}
+
+.proposal-content {
+  text-align: center;
+  position: relative;
+  padding: 3rem 2rem;
+  background: var(--paper);
+  border-radius: 28px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  animation: cardAppear 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.question {
+  font-family: var(--font-script);
+  font-size: clamp(2.6rem, 8vw, 4rem);
+  font-weight: 400;
+  color: var(--rose-deep);
+  margin: 0 0 1rem;
+  line-height: 1.2;
+}
+
+.romantic-line {
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 3.2vw, 1.45rem);
+  font-style: italic;
+  color: var(--ink-soft);
+  margin: 0 0 2.5rem;
+  min-height: 2.5em;
+  transition: opacity 0.8s ease;
+  padding: 0 0.5rem;
+}
+
+.buttons-wrap {
+  position: relative;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  flex-wrap: nowrap;
+}
+
+.buttons-wrap .btn-yes {
+  margin-right: 0.35rem;
+}
+
+.btn {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 2.8vw, 1.32rem);
+  font-weight: 600;
+  padding: 0.95rem 2.1rem;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-yes {
+  position: relative;
+  z-index: 3;
+  background: linear-gradient(135deg, var(--rose-deep) 0%, var(--rose) 40%, var(--rose-light) 100%);
+  color: var(--paper);
+  box-shadow: 0 6px 28px rgba(212, 122, 138, 0.4);
+}
+
+.btn-yes:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 40px rgba(212, 122, 138, 0.45);
+}
+
+.btn-no {
+  position: fixed;
+  z-index: 5;
+  background: var(--paper);
+  color: var(--ink-soft);
+  border: 1.5px solid rgba(212, 122, 138, 0.4);
+  box-shadow: 0 4px 20px rgba(180, 100, 120, 0.12);
+}
+
+/* Invisible placeholder so layout has space for No; real No is portaled on top */
+.no-button-placeholder {
+  visibility: hidden;
+  pointer-events: none;
+  position: relative;
+  z-index: 0;
+}
+
+.btn-no:hover {
+  color: var(--rose-deep);
+  border-color: var(--rose-light);
+  box-shadow: 0 6px 24px rgba(212, 122, 138, 0.2);
+}
+
+.hint {
+  margin-top: 1.5rem;
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  font-style: italic;
+}

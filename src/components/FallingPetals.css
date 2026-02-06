@@ -1,0 +1,33 @@
+.falling-petals {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.petal {
+  position: absolute;
+  top: -20px;
+  background: linear-gradient(135deg, #f8b4c4 0%, #f4a0b0 50%, #e8a0b0 100%);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  animation: fall linear infinite;
+  box-shadow: 0 0 6px rgba(248, 180, 196, 0.3);
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+    opacity: 0;
+  }
+  5% {
+    opacity: var(--petal-opacity, 0.2);
+  }
+  95% {
+    opacity: var(--petal-opacity, 0.2);
+  }
+  100% {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}

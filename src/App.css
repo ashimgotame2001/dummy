@@ -1,0 +1,8 @@
+/* Global romantic app styles – layout and shared components live in their own CSS */
+
+#root {
+  min-height: 100vh;
+  min-width: 100%;
+}
+
+/* Smooth route transitions could be added here via React Router + CSS */

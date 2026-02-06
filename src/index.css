@@ -1,0 +1,60 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Soft romantic palette - light & dreamy */
+  --rose-deep: #b85c6f;
+  --rose: #d47a8a;
+  --rose-light: #e8a0b0;
+  --blush: #f4c4ce;
+  --blush-pale: #fce4e9;
+  --cream: #fef8f9;
+  --paper: #fffcfd;
+  --ink: #4a2c34;
+  --ink-soft: #6b4452;
+  --ink-muted: #8b6b76;
+  --gold: #c9a882;
+  --gold-soft: rgba(201, 168, 130, 0.5);
+
+  --font-script: 'Great Vibes', cursive;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+
+  --shadow-dream: 0 8px 32px rgba(180, 100, 120, 0.12);
+  --shadow-card: 0 16px 48px rgba(180, 100, 120, 0.1), 0 0 0 1px rgba(255, 255, 255, 0.8);
+  --shadow-soft: 0 4px 20px rgba(180, 100, 120, 0.08);
+
+  font-family: var(--font-serif);
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--ink);
+  background: linear-gradient(180deg, #fdf2f5 0%, #fce8ed 30%, #f8e4e9 70%, #f5e2e8 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  position: relative;
+}
+
+#root {
+  min-height: 100vh;
+  min-width: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--rose);
+  outline-offset: 3px;
+}

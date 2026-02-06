@@ -1,0 +1,102 @@
+.romantic-layout {
+  min-height: 100vh;
+  min-width: 100vw;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+  background: linear-gradient(180deg, #fdf2f5 0%, #fce8ed 25%, #f8e4e9 60%, #f5e2e8 100%);
+  background-attachment: fixed;
+}
+
+.romantic-layout.success-page {
+  background: linear-gradient(180deg, #fef5f7 0%, #fce8ed 40%, #f8e4e9 100%);
+}
+
+.romantic-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 20%, rgba(252, 228, 237, 0.9) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 80% 80%, rgba(248, 228, 233, 0.8) 0%, transparent 50%);
+}
+
+.romantic-progress {
+  position: fixed;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  background: rgba(255, 252, 253, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 999px;
+  border: 1px solid rgba(232, 160, 176, 0.35);
+  box-shadow: 0 4px 24px rgba(180, 100, 120, 0.08);
+}
+
+.progress-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(232, 160, 176, 0.4);
+  border: 1px solid rgba(212, 122, 138, 0.3);
+  transition: all 0.35s ease;
+  text-decoration: none;
+}
+
+.progress-dot:hover {
+  background: rgba(232, 160, 176, 0.6);
+  transform: scale(1.2);
+}
+
+.progress-dot.active {
+  background: linear-gradient(135deg, var(--rose), var(--rose-light));
+  border-color: var(--blush);
+  box-shadow: 0 0 0 2px rgba(255, 252, 253, 0.9), 0 2px 12px rgba(212, 122, 138, 0.25);
+  transform: scale(1.15);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.romantic-main {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 520px;
+  padding: 2rem 1.5rem;
+  animation: pageIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.romantic-main a {
+  text-decoration: none;
+  color: inherit;
+}

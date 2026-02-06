@@ -1,0 +1,86 @@
+.welcome-content {
+  text-align: center;
+  position: relative;
+  padding: 3rem 2.25rem;
+  max-width: 460px;
+  margin: 0 auto;
+  background: var(--paper);
+  border-radius: 24px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  animation: cardAppear 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.welcome-content::after {
+  content: '♥';
+  position: absolute;
+  top: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  color: var(--rose-light);
+  opacity: 0.6;
+}
+
+.welcome-tagline {
+  font-family: var(--font-display);
+  font-size: clamp(0.7rem, 1.8vw, 0.85rem);
+  font-style: italic;
+  color: var(--ink-muted);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin: 0 0 0.75rem;
+}
+
+.welcome-title {
+  font-family: var(--font-script);
+  font-size: clamp(2.9rem, 11vw, 4.8rem);
+  font-weight: 400;
+  color: var(--rose-deep);
+  margin: 0 0 1rem;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+
+.welcome-sub {
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 3vw, 1.35rem);
+  color: var(--ink-soft);
+  line-height: 1.75;
+  margin: 0 0 2rem;
+}
+
+.btn-romantic {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 2.8vw, 1.25rem);
+  font-weight: 600;
+  padding: 1rem 2.5rem;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-welcome {
+  background: linear-gradient(135deg, var(--rose-deep) 0%, var(--rose) 50%, var(--rose-light) 100%);
+  color: var(--paper);
+  box-shadow: 0 6px 24px rgba(212, 122, 138, 0.35);
+}
+
+.btn-welcome:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 32px rgba(212, 122, 138, 0.4);
+}
